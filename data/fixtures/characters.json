@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "slug": "monkey-d-luffy",
+    "name": "Monkey D. Luffy",
+    "job": "Captain",
+    "bounty": "3,000,000,000",
+    "bountyNumber": 3000000000,
+    "status": "alive",
+    "crewId": 1,
+    "fruitId": 3
+  },
+  {
+    "id": 2,
+    "slug": "trafalgar-d-water-law",
+    "name": "Trafalgar D. Water Law",
+    "job": "Captain / Doctor",
+    "bounty": "3,000,000,000",
+    "bountyNumber": 3000000000,
+    "status": "alive",
+    "crewId": 2,
+    "fruitId": 1
+  },
+  {
+    "id": 3,
+    "slug": "smoker",
+    "name": "Smoker",
+    "job": "Vice Admiral",
+    "bounty": "unknown",
+    "bountyNumber": null,
+    "status": "alive",
+    "crewId": 3,
+    "fruitId": 2
+  },
+  {
+    "id": 4,
+    "slug": "chaka",
+    "name": "Chaka",
+    "job": "Royal Guard",
+    "bounty": "none",
+    "bountyNumber": null,
+    "status": "alive",
+    "fruitId": 4
+  }
+]

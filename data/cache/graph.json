@@ -1,0 +1,2549 @@
+{
+  "nodes": [
+    {
+      "id": "character:1",
+      "type": "character",
+      "label": "Monkey D. Luffy"
+    },
+    {
+      "id": "character:2",
+      "type": "character",
+      "label": "Trafalgar D. Water Law"
+    },
+    {
+      "id": "character:3",
+      "type": "character",
+      "label": "Smoker"
+    },
+    {
+      "id": "character:4",
+      "type": "character",
+      "label": "Chaka"
+    },
+    {
+      "id": "crew:1",
+      "type": "crew",
+      "label": "Straw Hat Pirates"
+    },
+    {
+      "id": "crew:2",
+      "type": "crew",
+      "label": "Heart Pirates"
+    },
+    {
+      "id": "crew:3",
+      "type": "crew",
+      "label": "Navy"
+    },
+    {
+      "id": "fruit:1",
+      "type": "fruit",
+      "label": "Age-Age Fruit"
+    },
+    {
+      "id": "fruit:10",
+      "type": "fruit",
+      "label": "Bomu Bomu no Mi"
+    },
+    {
+      "id": "fruit:100",
+      "type": "fruit",
+      "label": "Sew-Sew Fruit"
+    },
+    {
+      "id": "fruit:101",
+      "type": "fruit",
+      "label": "Shadow-Shadow Fruit"
+    },
+    {
+      "id": "fruit:102",
+      "type": "fruit",
+      "label": "Sick-Sick Fruit"
+    },
+    {
+      "id": "fruit:103",
+      "type": "fruit",
+      "label": "Slow-Slow Fruit"
+    },
+    {
+      "id": "fruit:104",
+      "type": "fruit",
+      "label": "Sube Sube no Mi"
+    },
+    {
+      "id": "fruit:105",
+      "type": "fruit",
+      "label": "Snake-Snake Fruit, Model: King Cobra"
+    },
+    {
+      "id": "fruit:106",
+      "type": "fruit",
+      "label": "Snake-Snake Fruit, Model: Yamata-no-Orochi"
+    },
+    {
+      "id": "fruit:107",
+      "type": "fruit",
+      "label": "Snake-Snake Fruit: Model Anaconda"
+    },
+    {
+      "id": "fruit:108",
+      "type": "fruit",
+      "label": "Snip-Snip Fruit"
+    },
+    {
+      "id": "fruit:109",
+      "type": "fruit",
+      "label": "Snow-Snow Fruit"
+    },
+    {
+      "id": "fruit:11",
+      "type": "fruit",
+      "label": "Book-Book Fruit"
+    },
+    {
+      "id": "fruit:110",
+      "type": "fruit",
+      "label": "Soot-Soot Fruit"
+    },
+    {
+      "id": "fruit:111",
+      "type": "fruit",
+      "label": "Soul-Soul Fruit"
+    },
+    {
+      "id": "fruit:112",
+      "type": "fruit",
+      "label": "Spider-Spider Fruit"
+    },
+    {
+      "id": "fruit:113",
+      "type": "fruit",
+      "label": "Spike-Spike Fruit"
+    },
+    {
+      "id": "fruit:114",
+      "type": "fruit",
+      "label": "Spin-Spin Fruit"
+    },
+    {
+      "id": "fruit:115",
+      "type": "fruit",
+      "label": "Spring-Spring Fruit"
+    },
+    {
+      "id": "fruit:116",
+      "type": "fruit",
+      "label": "Stick-Stick Fruit"
+    },
+    {
+      "id": "fruit:117",
+      "type": "fruit",
+      "label": "Stone-Stone Fruit"
+    },
+    {
+      "id": "fruit:118",
+      "type": "fruit",
+      "label": "Straw-Straw Fruit"
+    },
+    {
+      "id": "fruit:119",
+      "type": "fruit",
+      "label": "Ito Ito no Mi"
+    },
+    {
+      "id": "fruit:12",
+      "type": "fruit",
+      "label": "Brain-Brain Fruit"
+    },
+    {
+      "id": "fruit:120",
+      "type": "fruit",
+      "label": "Strong-Strong Fruit"
+    },
+    {
+      "id": "fruit:121",
+      "type": "fruit",
+      "label": "Swamp-Swamp Fruit"
+    },
+    {
+      "id": "fruit:122",
+      "type": "fruit",
+      "label": "Swim-Swim Fruit"
+    },
+    {
+      "id": "fruit:123",
+      "type": "fruit",
+      "label": "Time-Time Fruit"
+    },
+    {
+      "id": "fruit:124",
+      "type": "fruit",
+      "label": "Ton-Ton Fruit"
+    },
+    {
+      "id": "fruit:125",
+      "type": "fruit",
+      "label": "Tone-Tone Fruit"
+    },
+    {
+      "id": "fruit:126",
+      "type": "fruit",
+      "label": "Tremor-Tremor Fruit"
+    },
+    {
+      "id": "fruit:127",
+      "type": "fruit",
+      "label": "Turtle-Turtle Fruit"
+    },
+    {
+      "id": "fruit:128",
+      "type": "fruit",
+      "label": "Tweet-Tweet Fruit"
+    },
+    {
+      "id": "fruit:129",
+      "type": "fruit",
+      "label": "Twinkle-Twinkle Fruit"
+    },
+    {
+      "id": "fruit:13",
+      "type": "fruit",
+      "label": "Brush-Brush Fruit"
+    },
+    {
+      "id": "fruit:130",
+      "type": "fruit",
+      "label": "Venom-Venom Fruit"
+    },
+    {
+      "id": "fruit:131",
+      "type": "fruit",
+      "label": "Warp-Warp Fruit"
+    },
+    {
+      "id": "fruit:132",
+      "type": "fruit",
+      "label": "Wash-Wash Fruit"
+    },
+    {
+      "id": "fruit:133",
+      "type": "fruit",
+      "label": "Wax-Wax Fruit"
+    },
+    {
+      "id": "fruit:134",
+      "type": "fruit",
+      "label": "Wheel-Wheel Fruit"
+    },
+    {
+      "id": "fruit:135",
+      "type": "fruit",
+      "label": "Woods-Woods Fruit"
+    },
+    {
+      "id": "fruit:136",
+      "type": "fruit",
+      "label": "Wring-Wring Fruit"
+    },
+    {
+      "id": "fruit:137",
+      "type": "fruit",
+      "label": "Tori Tori no Mi, Model: Falcon"
+    },
+    {
+      "id": "fruit:138",
+      "type": "fruit",
+      "label": "Hito Hito no Mi, Model: Nika"
+    },
+    {
+      "id": "fruit:14",
+      "type": "fruit",
+      "label": "Bubble-Bubble Fruit"
+    },
+    {
+      "id": "fruit:15",
+      "type": "fruit",
+      "label": "Bug-Bug Fruit, Model: Hornet"
+    },
+    {
+      "id": "fruit:16",
+      "type": "fruit",
+      "label": "Bug-Bug Fruit, Model: Rhinoceros beetle"
+    },
+    {
+      "id": "fruit:17",
+      "type": "fruit",
+      "label": "Butter-Butter Fruit"
+    },
+    {
+      "id": "fruit:18",
+      "type": "fruit",
+      "label": "Calm-Calm Fruit"
+    },
+    {
+      "id": "fruit:19",
+      "type": "fruit",
+      "label": "Castle-Castle Fruit"
+    },
+    {
+      "id": "fruit:2",
+      "type": "fruit",
+      "label": "Arms-Arms Fruit"
+    },
+    {
+      "id": "fruit:20",
+      "type": "fruit",
+      "label": "Neko Neko no Mi, Model: Leopard"
+    },
+    {
+      "id": "fruit:21",
+      "type": "fruit",
+      "label": "Cat-Cat Fruit, Saber-Toothed Tiger Model"
+    },
+    {
+      "id": "fruit:22",
+      "type": "fruit",
+      "label": "Bara Bara no Mi"
+    },
+    {
+      "id": "fruit:23",
+      "type": "fruit",
+      "label": "Clear-Clear Fruit"
+    },
+    {
+      "id": "fruit:24",
+      "type": "fruit",
+      "label": "Clone-Clone Fruit"
+    },
+    {
+      "id": "fruit:25",
+      "type": "fruit",
+      "label": "Cook-Cook Fruit"
+    },
+    {
+      "id": "fruit:26",
+      "type": "fruit",
+      "label": "Cream-Cream Fruit"
+    },
+    {
+      "id": "fruit:27",
+      "type": "fruit",
+      "label": "Yami Yami no Mi"
+    },
+    {
+      "id": "fruit:28",
+      "type": "fruit",
+      "label": "Dice-Dice Fruit"
+    },
+    {
+      "id": "fruit:29",
+      "type": "fruit",
+      "label": "Dog-Dog Fruit, Model Tanuki"
+    },
+    {
+      "id": "fruit:3",
+      "type": "fruit",
+      "label": "Art-Art Fruit"
+    },
+    {
+      "id": "fruit:30",
+      "type": "fruit",
+      "label": "Inu Inu no Mi, Model: Jackal"
+    },
+    {
+      "id": "fruit:31",
+      "type": "fruit",
+      "label": "Dog-Dog Fruit, Model: Nine Tailed Fox"
+    },
+    {
+      "id": "fruit:32",
+      "type": "fruit",
+      "label": "Inu Inu no Mi, Model: Okuchi no Makami"
+    },
+    {
+      "id": "fruit:33",
+      "type": "fruit",
+      "label": "Door-Door Fruit"
+    },
+    {
+      "id": "fruit:34",
+      "type": "fruit",
+      "label": "Ryu Ryu no Mi, Model: Allosaurus"
+    },
+    {
+      "id": "fruit:35",
+      "type": "fruit",
+      "label": "Dragon-Dragon Fruit, Model: Brachiosaurus"
+    },
+    {
+      "id": "fruit:36",
+      "type": "fruit",
+      "label": "Dragon-Dragon Fruit, Model: Spinosaurus"
+    },
+    {
+      "id": "fruit:37",
+      "type": "fruit",
+      "label": "Ryu Ryu no Mi, Model: Pteranodon"
+    },
+    {
+      "id": "fruit:38",
+      "type": "fruit",
+      "label": "Egg-Egg Fruit"
+    },
+    {
+      "id": "fruit:39",
+      "type": "fruit",
+      "label": "Eleph-Eleph Fruit"
+    },
+    {
+      "id": "fruit:4",
+      "type": "fruit",
+      "label": "Barrier-Barrier Fruit"
+    },
+    {
+      "id": "fruit:40",
+      "type": "fruit",
+      "label": "Zo Zo no Mi, Model: Mammoth"
+    },
+    {
+      "id": "fruit:41",
+      "type": "fruit",
+      "label": "Uo Uo no Mi, Model: Seiryu"
+    },
+    {
+      "id": "fruit:42",
+      "type": "fruit",
+      "label": "Mera Mera no Mi"
+    },
+    {
+      "id": "fruit:43",
+      "type": "fruit",
+      "label": "Float-Float Fruit"
+    },
+    {
+      "id": "fruit:44",
+      "type": "fruit",
+      "label": "Hana Hana no Mi"
+    },
+    {
+      "id": "fruit:45",
+      "type": "fruit",
+      "label": "Garb-Garb Fruit"
+    },
+    {
+      "id": "fruit:46",
+      "type": "fruit",
+      "label": "Gas-Gas Fruit"
+    },
+    {
+      "id": "fruit:47",
+      "type": "fruit",
+      "label": "Glare-Glare Fruit"
+    },
+    {
+      "id": "fruit:48",
+      "type": "fruit",
+      "label": "Pika Pika no Mi"
+    },
+    {
+      "id": "fruit:49",
+      "type": "fruit",
+      "label": "Glorp-Glorp Fruit"
+    },
+    {
+      "id": "fruit:5",
+      "type": "fruit",
+      "label": "Berry-Berry Fruit"
+    },
+    {
+      "id": "fruit:50",
+      "type": "fruit",
+      "label": "Glug-Glug Fruit"
+    },
+    {
+      "id": "fruit:51",
+      "type": "fruit",
+      "label": "Gomu Gomu no Mi"
+    },
+    {
+      "id": "fruit:52",
+      "type": "fruit",
+      "label": "Heal-Heal Fruit"
+    },
+    {
+      "id": "fruit:53",
+      "type": "fruit",
+      "label": "Heat-Heat Fruit"
+    },
+    {
+      "id": "fruit:54",
+      "type": "fruit",
+      "label": "Hobby-Hobby Fruit"
+    },
+    {
+      "id": "fruit:55",
+      "type": "fruit",
+      "label": "Hollow-Hollow Fruit"
+    },
+    {
+      "id": "fruit:56",
+      "type": "fruit",
+      "label": "Horm-Horm Fruit"
+    },
+    {
+      "id": "fruit:57",
+      "type": "fruit",
+      "label": "Horse-Horse Fruit"
+    },
+    {
+      "id": "fruit:58",
+      "type": "fruit",
+      "label": "Huge-Huge Fruit"
+    },
+    {
+      "id": "fruit:59",
+      "type": "fruit",
+      "label": "Hito Hito no Mi"
+    },
+    {
+      "id": "fruit:6",
+      "type": "fruit",
+      "label": "Bind-Bind Fruit"
+    },
+    {
+      "id": "fruit:60",
+      "type": "fruit",
+      "label": "Human-Human Fruit Model Onyudo"
+    },
+    {
+      "id": "fruit:61",
+      "type": "fruit",
+      "label": "Hito Hito no Mi, Model: Daibutsu"
+    },
+    {
+      "id": "fruit:62",
+      "type": "fruit",
+      "label": "Hie Hie no Mi"
+    },
+    {
+      "id": "fruit:63",
+      "type": "fruit",
+      "label": "Isle-Isle Fruit"
+    },
+    {
+      "id": "fruit:64",
+      "type": "fruit",
+      "label": "Jacket-Jacket Fruit"
+    },
+    {
+      "id": "fruit:65",
+      "type": "fruit",
+      "label": "Kilo Kilo no Mi"
+    },
+    {
+      "id": "fruit:66",
+      "type": "fruit",
+      "label": "Lick-Lick Fruit"
+    },
+    {
+      "id": "fruit:67",
+      "type": "fruit",
+      "label": "Love-Love Fruit"
+    },
+    {
+      "id": "fruit:68",
+      "type": "fruit",
+      "label": "Luck-Luck Fruit"
+    },
+    {
+      "id": "fruit:69",
+      "type": "fruit",
+      "label": "Magu Magu no Mi"
+    },
+    {
+      "id": "fruit:7",
+      "type": "fruit",
+      "label": "Bird-Bird Fruit, Model: Albatross"
+    },
+    {
+      "id": "fruit:70",
+      "type": "fruit",
+      "label": "Magnet-Magnet Fruit"
+    },
+    {
+      "id": "fruit:71",
+      "type": "fruit",
+      "label": "Mark-Mark Fruit"
+    },
+    {
+      "id": "fruit:72",
+      "type": "fruit",
+      "label": "Memo-Memo Fruit"
+    },
+    {
+      "id": "fruit:73",
+      "type": "fruit",
+      "label": "Millet-Millet Fruit"
+    },
+    {
+      "id": "fruit:74",
+      "type": "fruit",
+      "label": "Mini-Mini Fruit"
+    },
+    {
+      "id": "fruit:75",
+      "type": "fruit",
+      "label": "Mirror-Mirror Fruit"
+    },
+    {
+      "id": "fruit:76",
+      "type": "fruit",
+      "label": "Mochi Mochi no Mi"
+    },
+    {
+      "id": "fruit:77",
+      "type": "fruit",
+      "label": "Mole-Mole Fruit"
+    },
+    {
+      "id": "fruit:78",
+      "type": "fruit",
+      "label": "Munch-Munch Fruit"
+    },
+    {
+      "id": "fruit:79",
+      "type": "fruit",
+      "label": "Mutt-Mutt Fruit"
+    },
+    {
+      "id": "fruit:8",
+      "type": "fruit",
+      "label": "Tori Tori no Mi, Model: Phoenix"
+    },
+    {
+      "id": "fruit:80",
+      "type": "fruit",
+      "label": "Mutt-Mutt Fruit Wolf Model"
+    },
+    {
+      "id": "fruit:81",
+      "type": "fruit",
+      "label": "Op-Op Fruit"
+    },
+    {
+      "id": "fruit:82",
+      "type": "fruit",
+      "label": "Ushi Ushi no Mi, Model: Bison"
+    },
+    {
+      "id": "fruit:83",
+      "type": "fruit",
+      "label": "Ox-Ox Fruit, Model: Giraffe"
+    },
+    {
+      "id": "fruit:84",
+      "type": "fruit",
+      "label": "Paw-Paw Fruit"
+    },
+    {
+      "id": "fruit:85",
+      "type": "fruit",
+      "label": "Pile-Pile Fruit"
+    },
+    {
+      "id": "fruit:86",
+      "type": "fruit",
+      "label": "Moku Moku no Mi"
+    },
+    {
+      "id": "fruit:87",
+      "type": "fruit",
+      "label": "Pocket-Pocket Fruit"
+    },
+    {
+      "id": "fruit:88",
+      "type": "fruit",
+      "label": "Pop-Pop Fruit"
+    },
+    {
+      "id": "fruit:89",
+      "type": "fruit",
+      "label": "Press-Press Fruit"
+    },
+    {
+      "id": "fruit:9",
+      "type": "fruit",
+      "label": "Bis-Bis Fruit"
+    },
+    {
+      "id": "fruit:90",
+      "type": "fruit",
+      "label": "Puff-Puff Fruit"
+    },
+    {
+      "id": "fruit:91",
+      "type": "fruit",
+      "label": "Pump-Pump Fruit"
+    },
+    {
+      "id": "fruit:92",
+      "type": "fruit",
+      "label": "Push-Push Fruit"
+    },
+    {
+      "id": "fruit:93",
+      "type": "fruit",
+      "label": "Revive-Revive Fruit"
+    },
+    {
+      "id": "fruit:94",
+      "type": "fruit",
+      "label": "Ripe-Ripe Fruit"
+    },
+    {
+      "id": "fruit:95",
+      "type": "fruit",
+      "label": "Ripple-Ripple Fruit"
+    },
+    {
+      "id": "fruit:96",
+      "type": "fruit",
+      "label": "Goro Goro no Mi"
+    },
+    {
+      "id": "fruit:97",
+      "type": "fruit",
+      "label": "Rust-Rust Fruit"
+    },
+    {
+      "id": "fruit:98",
+      "type": "fruit",
+      "label": "Suna Suna no Mi"
+    },
+    {
+      "id": "fruit:99",
+      "type": "fruit",
+      "label": "Scroll-Scroll Jutsu"
+    },
+    {
+      "id": "type:ancient-zoan",
+      "type": "fruit_type",
+      "label": "Ancient Zoan"
+    },
+    {
+      "id": "type:logia",
+      "type": "fruit_type",
+      "label": "Logia"
+    },
+    {
+      "id": "type:mythical-zoan",
+      "type": "fruit_type",
+      "label": "Mythical Zoan"
+    },
+    {
+      "id": "type:paramecia",
+      "type": "fruit_type",
+      "label": "Paramecia"
+    },
+    {
+      "id": "type:unknown",
+      "type": "fruit_type",
+      "label": "Unknown"
+    },
+    {
+      "id": "type:zoan",
+      "type": "fruit_type",
+      "label": "Zoan"
+    }
+  ],
+  "edges": [
+    {
+      "id": "character:1->crew:1",
+      "source": "character:1",
+      "target": "crew:1",
+      "relation": "member_of"
+    },
+    {
+      "id": "character:1->fruit:138",
+      "source": "character:1",
+      "target": "fruit:138",
+      "relation": "ate"
+    },
+    {
+      "id": "character:2->crew:2",
+      "source": "character:2",
+      "target": "crew:2",
+      "relation": "member_of"
+    },
+    {
+      "id": "character:2->fruit:81",
+      "source": "character:2",
+      "target": "fruit:81",
+      "relation": "ate"
+    },
+    {
+      "id": "character:3->crew:3",
+      "source": "character:3",
+      "target": "crew:3",
+      "relation": "member_of"
+    },
+    {
+      "id": "character:3->fruit:86",
+      "source": "character:3",
+      "target": "fruit:86",
+      "relation": "ate"
+    },
+    {
+      "id": "character:4->fruit:30",
+      "source": "character:4",
+      "target": "fruit:30",
+      "relation": "ate"
+    },
+    {
+      "id": "fruit:1->fruit:123",
+      "source": "fruit:1",
+      "target": "fruit:123",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:1->fruit:5",
+      "source": "fruit:1",
+      "target": "fruit:5",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:1->fruit:81",
+      "source": "fruit:1",
+      "target": "fruit:81",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:1->type:paramecia",
+      "source": "fruit:1",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:10->fruit:28",
+      "source": "fruit:10",
+      "target": "fruit:28",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:10->fruit:52",
+      "source": "fruit:10",
+      "target": "fruit:52",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:10->type:paramecia",
+      "source": "fruit:10",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:100->fruit:122",
+      "source": "fruit:100",
+      "target": "fruit:122",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:100->fruit:136",
+      "source": "fruit:100",
+      "target": "fruit:136",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:100->type:paramecia",
+      "source": "fruit:100",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:101->fruit:111",
+      "source": "fruit:101",
+      "target": "fruit:111",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:101->fruit:130",
+      "source": "fruit:101",
+      "target": "fruit:130",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:101->type:paramecia",
+      "source": "fruit:101",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:102->type:paramecia",
+      "source": "fruit:102",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:103->type:paramecia",
+      "source": "fruit:103",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:104->type:paramecia",
+      "source": "fruit:104",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:105->fruit:127",
+      "source": "fruit:105",
+      "target": "fruit:127",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:105->type:zoan",
+      "source": "fruit:105",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:106->type:mythical-zoan",
+      "source": "fruit:106",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:107->type:zoan",
+      "source": "fruit:107",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:108->type:paramecia",
+      "source": "fruit:108",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:109->fruit:121",
+      "source": "fruit:109",
+      "target": "fruit:121",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:109->type:logia",
+      "source": "fruit:109",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:11->fruit:26",
+      "source": "fruit:11",
+      "target": "fruit:26",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:11->fruit:66",
+      "source": "fruit:11",
+      "target": "fruit:66",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:11->type:paramecia",
+      "source": "fruit:11",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:110->type:logia",
+      "source": "fruit:110",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:111->type:paramecia",
+      "source": "fruit:111",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:112->type:ancient-zoan",
+      "source": "fruit:112",
+      "target": "type:ancient-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:113->type:paramecia",
+      "source": "fruit:113",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:114->fruit:134",
+      "source": "fruit:114",
+      "target": "fruit:134",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:114->type:paramecia",
+      "source": "fruit:114",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:115->type:paramecia",
+      "source": "fruit:115",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:116->type:paramecia",
+      "source": "fruit:116",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:117->fruit:122",
+      "source": "fruit:117",
+      "target": "fruit:122",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:117->type:paramecia",
+      "source": "fruit:117",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:118->type:paramecia",
+      "source": "fruit:118",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:119->type:paramecia",
+      "source": "fruit:119",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:12->fruit:133",
+      "source": "fruit:12",
+      "target": "fruit:133",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:12->fruit:26",
+      "source": "fruit:12",
+      "target": "fruit:26",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:12->type:paramecia",
+      "source": "fruit:12",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:120->fruit:124",
+      "source": "fruit:120",
+      "target": "fruit:124",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:120->type:paramecia",
+      "source": "fruit:120",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:121->type:logia",
+      "source": "fruit:121",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:122->type:paramecia",
+      "source": "fruit:122",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:123->type:paramecia",
+      "source": "fruit:123",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:124->type:paramecia",
+      "source": "fruit:124",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:125->type:paramecia",
+      "source": "fruit:125",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:126->type:paramecia",
+      "source": "fruit:126",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:127->type:zoan",
+      "source": "fruit:127",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:128->type:zoan",
+      "source": "fruit:128",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:129->type:paramecia",
+      "source": "fruit:129",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:13->fruit:17",
+      "source": "fruit:13",
+      "target": "fruit:17",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:13->fruit:99",
+      "source": "fruit:13",
+      "target": "fruit:99",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:13->type:paramecia",
+      "source": "fruit:13",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:130->type:paramecia",
+      "source": "fruit:130",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:131->type:paramecia",
+      "source": "fruit:131",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:132->type:paramecia",
+      "source": "fruit:132",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:133->type:paramecia",
+      "source": "fruit:133",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:134->type:paramecia",
+      "source": "fruit:134",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:135->type:logia",
+      "source": "fruit:135",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:136->type:paramecia",
+      "source": "fruit:136",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:137->type:zoan",
+      "source": "fruit:137",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:138->type:mythical-zoan",
+      "source": "fruit:138",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:14->fruit:26",
+      "source": "fruit:14",
+      "target": "fruit:26",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:14->type:paramecia",
+      "source": "fruit:14",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:15->fruit:105",
+      "source": "fruit:15",
+      "target": "fruit:105",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:15->fruit:79",
+      "source": "fruit:15",
+      "target": "fruit:79",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:15->fruit:83",
+      "source": "fruit:15",
+      "target": "fruit:83",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:15->type:zoan",
+      "source": "fruit:15",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:16->fruit:30",
+      "source": "fruit:16",
+      "target": "fruit:30",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:16->fruit:57",
+      "source": "fruit:16",
+      "target": "fruit:57",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:16->fruit:80",
+      "source": "fruit:16",
+      "target": "fruit:80",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:16->type:zoan",
+      "source": "fruit:16",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:17->fruit:116",
+      "source": "fruit:17",
+      "target": "fruit:116",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:17->fruit:53",
+      "source": "fruit:17",
+      "target": "fruit:53",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:17->type:paramecia",
+      "source": "fruit:17",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:18->fruit:118",
+      "source": "fruit:18",
+      "target": "fruit:118",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:18->fruit:124",
+      "source": "fruit:18",
+      "target": "fruit:124",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:18->fruit:23",
+      "source": "fruit:18",
+      "target": "fruit:23",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:18->type:paramecia",
+      "source": "fruit:18",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:19->fruit:28",
+      "source": "fruit:19",
+      "target": "fruit:28",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:19->fruit:88",
+      "source": "fruit:19",
+      "target": "fruit:88",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:19->type:paramecia",
+      "source": "fruit:19",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:2->fruit:10",
+      "source": "fruit:2",
+      "target": "fruit:10",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:2->fruit:3",
+      "source": "fruit:2",
+      "target": "fruit:3",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:2->fruit:86",
+      "source": "fruit:2",
+      "target": "fruit:86",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:2->type:paramecia",
+      "source": "fruit:2",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:20->fruit:57",
+      "source": "fruit:20",
+      "target": "fruit:57",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:20->fruit:80",
+      "source": "fruit:20",
+      "target": "fruit:80",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:20->fruit:82",
+      "source": "fruit:20",
+      "target": "fruit:82",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:20->type:zoan",
+      "source": "fruit:20",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:21->fruit:112",
+      "source": "fruit:21",
+      "target": "fruit:112",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:21->fruit:34",
+      "source": "fruit:21",
+      "target": "fruit:34",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:21->fruit:36",
+      "source": "fruit:21",
+      "target": "fruit:36",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:21->type:ancient-zoan",
+      "source": "fruit:21",
+      "target": "type:ancient-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:22->fruit:56",
+      "source": "fruit:22",
+      "target": "fruit:56",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:22->type:paramecia",
+      "source": "fruit:22",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:23->fruit:95",
+      "source": "fruit:23",
+      "target": "fruit:95",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:23->fruit:97",
+      "source": "fruit:23",
+      "target": "fruit:97",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:23->type:paramecia",
+      "source": "fruit:23",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:24->fruit:56",
+      "source": "fruit:24",
+      "target": "fruit:56",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:24->type:paramecia",
+      "source": "fruit:24",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:25->fruit:133",
+      "source": "fruit:25",
+      "target": "fruit:133",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:25->type:paramecia",
+      "source": "fruit:25",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:26->fruit:118",
+      "source": "fruit:26",
+      "target": "fruit:118",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:26->fruit:133",
+      "source": "fruit:26",
+      "target": "fruit:133",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:26->type:paramecia",
+      "source": "fruit:26",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:27->fruit:48",
+      "source": "fruit:27",
+      "target": "fruit:48",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:27->fruit:62",
+      "source": "fruit:27",
+      "target": "fruit:62",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:27->fruit:98",
+      "source": "fruit:27",
+      "target": "fruit:98",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:27->type:logia",
+      "source": "fruit:27",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:28->fruit:33",
+      "source": "fruit:28",
+      "target": "fruit:33",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:28->type:paramecia",
+      "source": "fruit:28",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:29->fruit:127",
+      "source": "fruit:29",
+      "target": "fruit:127",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:29->fruit:57",
+      "source": "fruit:29",
+      "target": "fruit:57",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:29->fruit:59",
+      "source": "fruit:29",
+      "target": "fruit:59",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:29->type:zoan",
+      "source": "fruit:29",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:3->fruit:138",
+      "source": "fruit:3",
+      "target": "fruit:138",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:3->fruit:4",
+      "source": "fruit:3",
+      "target": "fruit:4",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:3->type:paramecia",
+      "source": "fruit:3",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:30->fruit:80",
+      "source": "fruit:30",
+      "target": "fruit:80",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:30->type:zoan",
+      "source": "fruit:30",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:31->fruit:32",
+      "source": "fruit:31",
+      "target": "fruit:32",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:31->fruit:41",
+      "source": "fruit:31",
+      "target": "fruit:41",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:31->fruit:60",
+      "source": "fruit:31",
+      "target": "fruit:60",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:31->type:mythical-zoan",
+      "source": "fruit:31",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:32->fruit:106",
+      "source": "fruit:32",
+      "target": "fruit:106",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:32->fruit:41",
+      "source": "fruit:32",
+      "target": "fruit:41",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:32->fruit:60",
+      "source": "fruit:32",
+      "target": "fruit:60",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:32->type:mythical-zoan",
+      "source": "fruit:32",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:33->type:paramecia",
+      "source": "fruit:33",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:34->fruit:35",
+      "source": "fruit:34",
+      "target": "fruit:35",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:34->fruit:40",
+      "source": "fruit:34",
+      "target": "fruit:40",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:34->type:ancient-zoan",
+      "source": "fruit:34",
+      "target": "type:ancient-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:35->fruit:40",
+      "source": "fruit:35",
+      "target": "fruit:40",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:35->type:ancient-zoan",
+      "source": "fruit:35",
+      "target": "type:ancient-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:36->fruit:112",
+      "source": "fruit:36",
+      "target": "fruit:112",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:36->fruit:40",
+      "source": "fruit:36",
+      "target": "fruit:40",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:36->type:ancient-zoan",
+      "source": "fruit:36",
+      "target": "type:ancient-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:37->type:ancient-zoan",
+      "source": "fruit:37",
+      "target": "type:ancient-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:38->fruit:127",
+      "source": "fruit:38",
+      "target": "fruit:127",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:38->fruit:59",
+      "source": "fruit:38",
+      "target": "fruit:59",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:38->type:zoan",
+      "source": "fruit:38",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:39->fruit:127",
+      "source": "fruit:39",
+      "target": "fruit:127",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:39->fruit:57",
+      "source": "fruit:39",
+      "target": "fruit:57",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:39->type:zoan",
+      "source": "fruit:39",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:4->fruit:30",
+      "source": "fruit:4",
+      "target": "fruit:30",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:4->type:paramecia",
+      "source": "fruit:4",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:40->fruit:112",
+      "source": "fruit:40",
+      "target": "fruit:112",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:40->type:ancient-zoan",
+      "source": "fruit:40",
+      "target": "type:ancient-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:41->fruit:60",
+      "source": "fruit:41",
+      "target": "fruit:60",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:41->type:mythical-zoan",
+      "source": "fruit:41",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:42->fruit:69",
+      "source": "fruit:42",
+      "target": "fruit:69",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:42->fruit:86",
+      "source": "fruit:42",
+      "target": "fruit:86",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:42->fruit:98",
+      "source": "fruit:42",
+      "target": "fruit:98",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:42->type:logia",
+      "source": "fruit:42",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:43->fruit:122",
+      "source": "fruit:43",
+      "target": "fruit:122",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:43->fruit:54",
+      "source": "fruit:43",
+      "target": "fruit:54",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:43->type:paramecia",
+      "source": "fruit:43",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:44->fruit:108",
+      "source": "fruit:44",
+      "target": "fruit:108",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:44->fruit:113",
+      "source": "fruit:44",
+      "target": "fruit:113",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:44->fruit:114",
+      "source": "fruit:44",
+      "target": "fruit:114",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:44->type:paramecia",
+      "source": "fruit:44",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:45->fruit:136",
+      "source": "fruit:45",
+      "target": "fruit:136",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:45->fruit:85",
+      "source": "fruit:45",
+      "target": "fruit:85",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:45->type:paramecia",
+      "source": "fruit:45",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:46->fruit:109",
+      "source": "fruit:46",
+      "target": "fruit:109",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:46->fruit:86",
+      "source": "fruit:46",
+      "target": "fruit:86",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:46->type:logia",
+      "source": "fruit:46",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:47->fruit:119",
+      "source": "fruit:47",
+      "target": "fruit:119",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:47->fruit:134",
+      "source": "fruit:47",
+      "target": "fruit:134",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:47->type:paramecia",
+      "source": "fruit:47",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:48->fruit:121",
+      "source": "fruit:48",
+      "target": "fruit:121",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:48->fruit:69",
+      "source": "fruit:48",
+      "target": "fruit:69",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:48->type:logia",
+      "source": "fruit:48",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:49->fruit:56",
+      "source": "fruit:49",
+      "target": "fruit:56",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:49->fruit:76",
+      "source": "fruit:49",
+      "target": "fruit:76",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:49->type:unknown",
+      "source": "fruit:49",
+      "target": "type:unknown",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:5->fruit:123",
+      "source": "fruit:5",
+      "target": "fruit:123",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:5->fruit:81",
+      "source": "fruit:5",
+      "target": "fruit:81",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:5->type:paramecia",
+      "source": "fruit:5",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:50->fruit:53",
+      "source": "fruit:50",
+      "target": "fruit:53",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:50->fruit:64",
+      "source": "fruit:50",
+      "target": "fruit:64",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:50->type:paramecia",
+      "source": "fruit:50",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:51->type:mythical-zoan",
+      "source": "fruit:51",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:52->fruit:56",
+      "source": "fruit:52",
+      "target": "fruit:56",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:52->type:paramecia",
+      "source": "fruit:52",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:53->fruit:113",
+      "source": "fruit:53",
+      "target": "fruit:113",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:53->fruit:58",
+      "source": "fruit:53",
+      "target": "fruit:58",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:53->type:paramecia",
+      "source": "fruit:53",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:54->fruit:129",
+      "source": "fruit:54",
+      "target": "fruit:129",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:54->type:paramecia",
+      "source": "fruit:54",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:55->type:paramecia",
+      "source": "fruit:55",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:56->type:paramecia",
+      "source": "fruit:56",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:57->fruit:80",
+      "source": "fruit:57",
+      "target": "fruit:80",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:57->type:zoan",
+      "source": "fruit:57",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:58->fruit:124",
+      "source": "fruit:58",
+      "target": "fruit:124",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:58->fruit:65",
+      "source": "fruit:58",
+      "target": "fruit:65",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:58->type:paramecia",
+      "source": "fruit:58",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:59->fruit:105",
+      "source": "fruit:59",
+      "target": "fruit:105",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:59->fruit:79",
+      "source": "fruit:59",
+      "target": "fruit:79",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:59->fruit:83",
+      "source": "fruit:59",
+      "target": "fruit:83",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:59->type:zoan",
+      "source": "fruit:59",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:6->fruit:44",
+      "source": "fruit:6",
+      "target": "fruit:44",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:6->fruit:88",
+      "source": "fruit:6",
+      "target": "fruit:88",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:6->type:paramecia",
+      "source": "fruit:6",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:60->type:mythical-zoan",
+      "source": "fruit:60",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:61->type:mythical-zoan",
+      "source": "fruit:61",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:62->fruit:69",
+      "source": "fruit:62",
+      "target": "fruit:69",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:62->type:logia",
+      "source": "fruit:62",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:63->fruit:126",
+      "source": "fruit:63",
+      "target": "fruit:126",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:63->fruit:65",
+      "source": "fruit:63",
+      "target": "fruit:65",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:63->type:paramecia",
+      "source": "fruit:63",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:64->type:paramecia",
+      "source": "fruit:64",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:65->fruit:124",
+      "source": "fruit:65",
+      "target": "fruit:124",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:65->fruit:74",
+      "source": "fruit:65",
+      "target": "fruit:74",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:65->type:paramecia",
+      "source": "fruit:65",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:66->fruit:117",
+      "source": "fruit:66",
+      "target": "fruit:117",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:66->type:paramecia",
+      "source": "fruit:66",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:67->type:paramecia",
+      "source": "fruit:67",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:68->fruit:84",
+      "source": "fruit:68",
+      "target": "fruit:84",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:68->type:paramecia",
+      "source": "fruit:68",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:69->fruit:98",
+      "source": "fruit:69",
+      "target": "fruit:98",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:69->type:logia",
+      "source": "fruit:69",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:7->fruit:105",
+      "source": "fruit:7",
+      "target": "fruit:105",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:7->fruit:128",
+      "source": "fruit:7",
+      "target": "fruit:128",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:7->fruit:15",
+      "source": "fruit:7",
+      "target": "fruit:15",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:7->type:zoan",
+      "source": "fruit:7",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:70->fruit:111",
+      "source": "fruit:70",
+      "target": "fruit:111",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:70->fruit:89",
+      "source": "fruit:70",
+      "target": "fruit:89",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:70->type:paramecia",
+      "source": "fruit:70",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:71->type:paramecia",
+      "source": "fruit:71",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:72->type:paramecia",
+      "source": "fruit:72",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:73->type:paramecia",
+      "source": "fruit:73",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:74->fruit:124",
+      "source": "fruit:74",
+      "target": "fruit:124",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:74->type:paramecia",
+      "source": "fruit:74",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:75->fruit:99",
+      "source": "fruit:75",
+      "target": "fruit:99",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:75->type:paramecia",
+      "source": "fruit:75",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:76->fruit:121",
+      "source": "fruit:76",
+      "target": "fruit:121",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:76->type:unknown",
+      "source": "fruit:76",
+      "target": "type:unknown",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:77->fruit:105",
+      "source": "fruit:77",
+      "target": "fruit:105",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:77->fruit:83",
+      "source": "fruit:77",
+      "target": "fruit:83",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:77->type:zoan",
+      "source": "fruit:77",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:78->type:paramecia",
+      "source": "fruit:78",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:79->fruit:127",
+      "source": "fruit:79",
+      "target": "fruit:127",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:79->fruit:83",
+      "source": "fruit:79",
+      "target": "fruit:83",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:79->type:zoan",
+      "source": "fruit:79",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:8->fruit:31",
+      "source": "fruit:8",
+      "target": "fruit:31",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:8->fruit:32",
+      "source": "fruit:8",
+      "target": "fruit:32",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:8->fruit:60",
+      "source": "fruit:8",
+      "target": "fruit:60",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:8->type:mythical-zoan",
+      "source": "fruit:8",
+      "target": "type:mythical-zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:80->type:zoan",
+      "source": "fruit:80",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:81->fruit:123",
+      "source": "fruit:81",
+      "target": "fruit:123",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:81->type:paramecia",
+      "source": "fruit:81",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:82->type:zoan",
+      "source": "fruit:82",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:83->fruit:105",
+      "source": "fruit:83",
+      "target": "fruit:105",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:83->fruit:127",
+      "source": "fruit:83",
+      "target": "fruit:127",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:83->type:zoan",
+      "source": "fruit:83",
+      "target": "type:zoan",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:84->fruit:95",
+      "source": "fruit:84",
+      "target": "fruit:95",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:84->type:paramecia",
+      "source": "fruit:84",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:85->fruit:102",
+      "source": "fruit:85",
+      "target": "fruit:102",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:85->type:paramecia",
+      "source": "fruit:85",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:86->type:logia",
+      "source": "fruit:86",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:87->fruit:90",
+      "source": "fruit:87",
+      "target": "fruit:90",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:87->type:paramecia",
+      "source": "fruit:87",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:88->type:paramecia",
+      "source": "fruit:88",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:89->fruit:111",
+      "source": "fruit:89",
+      "target": "fruit:111",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:89->type:paramecia",
+      "source": "fruit:89",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:9->fruit:118",
+      "source": "fruit:9",
+      "target": "fruit:118",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:9->fruit:119",
+      "source": "fruit:9",
+      "target": "fruit:119",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:9->fruit:14",
+      "source": "fruit:9",
+      "target": "fruit:14",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:9->type:paramecia",
+      "source": "fruit:9",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:90->type:paramecia",
+      "source": "fruit:90",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:91->type:paramecia",
+      "source": "fruit:91",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:92->fruit:122",
+      "source": "fruit:92",
+      "target": "fruit:122",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:92->fruit:124",
+      "source": "fruit:92",
+      "target": "fruit:124",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:92->fruit:126",
+      "source": "fruit:92",
+      "target": "fruit:126",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:92->type:paramecia",
+      "source": "fruit:92",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:93->fruit:111",
+      "source": "fruit:93",
+      "target": "fruit:111",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:93->type:paramecia",
+      "source": "fruit:93",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:94->fruit:95",
+      "source": "fruit:94",
+      "target": "fruit:95",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:94->type:paramecia",
+      "source": "fruit:94",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:95->fruit:134",
+      "source": "fruit:95",
+      "target": "fruit:134",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:95->type:paramecia",
+      "source": "fruit:95",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:96->fruit:110",
+      "source": "fruit:96",
+      "target": "fruit:110",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:96->type:logia",
+      "source": "fruit:96",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:97->fruit:133",
+      "source": "fruit:97",
+      "target": "fruit:133",
+      "relation": "similar_to"
+    },
+    {
+      "id": "fruit:97->type:paramecia",
+      "source": "fruit:97",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:98->type:logia",
+      "source": "fruit:98",
+      "target": "type:logia",
+      "relation": "belongs_to"
+    },
+    {
+      "id": "fruit:99->type:paramecia",
+      "source": "fruit:99",
+      "target": "type:paramecia",
+      "relation": "belongs_to"
+    }
+  ]
+}

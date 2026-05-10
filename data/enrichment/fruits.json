@@ -1,0 +1,476 @@
+{
+  "1": {
+    "tags": [
+      "spatial",
+      "medical",
+      "high_utility",
+      "rare"
+    ],
+    "abilityClasses": [
+      "spatial_manipulation",
+      "healing",
+      "control"
+    ],
+    "combatRoles": [
+      "support",
+      "battlefield_control",
+      "utility"
+    ],
+    "weaknesses": [
+      "Room techniques can be stamina intensive",
+      "Standard sea weakness"
+    ],
+    "strengths": [
+      "Extreme surgical precision",
+      "Battlefield repositioning",
+      "Medical utility"
+    ],
+    "awakeningStatus": "confirmed",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 4,
+      "defense": 3,
+      "mobility": 5,
+      "utility": 5,
+      "range": 5,
+      "battlefieldControl": 5,
+      "complexity": 5,
+      "narrativeImpact": 4
+    },
+    "spoiler": {
+      "firstKnownArc": "Punk Hazard",
+      "firstKnownChapter": 661,
+      "firstKnownEpisode": 586,
+      "safeName": "Later-arc surgical fruit",
+      "safeRomanName": "Name hidden until Punk Hazard",
+      "safeDescription": "A later-arc Paramecia reveal is documented in reveal metadata.",
+      "sensitiveTerms": [
+        "Law",
+        "Room",
+        "Ope Ope",
+        "surgeon"
+      ],
+      "revealLevel": "moderate_spoiler"
+    }
+  },
+  "2": {
+    "tags": [
+      "elemental"
+    ],
+    "abilityClasses": [
+      "elemental_transformation",
+      "substance_generation"
+    ],
+    "combatRoles": [
+      "mobility",
+      "crowd_control",
+      "recon"
+    ],
+    "weaknesses": [
+      "Standard sea weakness",
+      "Can be countered by Haki"
+    ],
+    "strengths": [
+      "Logia intangibility",
+      "Area coverage",
+      "Restraint utility"
+    ],
+    "awakeningStatus": "unknown",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 3,
+      "defense": 4,
+      "mobility": 4,
+      "utility": 3,
+      "range": 4,
+      "battlefieldControl": 4,
+      "complexity": 2,
+      "narrativeImpact": 3
+    },
+    "spoiler": {
+      "firstKnownArc": "Loguetown",
+      "firstKnownChapter": 100,
+      "firstKnownEpisode": 48,
+      "revealLevel": "safe"
+    }
+  },
+  "3": {
+    "tags": [
+      "mythical",
+      "body_based",
+      "toon_force",
+      "awakening_confirmed"
+    ],
+    "abilityClasses": [
+      "body_modification",
+      "mythical_transformation",
+      "conceptual_hax"
+    ],
+    "combatRoles": [
+      "offense",
+      "defense",
+      "mobility"
+    ],
+    "weaknesses": [
+      "Major stamina drain after peak output",
+      "Standard sea weakness"
+    ],
+    "strengths": [
+      "Extreme physical freedom",
+      "Creative combat scaling",
+      "Confirmed awakening"
+    ],
+    "awakeningStatus": "confirmed",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 5,
+      "defense": 5,
+      "mobility": 5,
+      "utility": 5,
+      "range": 4,
+      "battlefieldControl": 5,
+      "complexity": 5,
+      "narrativeImpact": 5
+    },
+    "spoiler": {
+      "firstKnownArc": "Wano Country",
+      "firstKnownChapter": 1044,
+      "firstKnownEpisode": 1071,
+      "safeName": "Gomu Gomu no Mi",
+      "safeRomanName": "Gomu Gomu no Mi",
+      "safeDescription": "The publicly known rubber-body fruit is shown while its true nature, tags, awakening, and later reveal details are hidden.",
+      "sensitiveTerms": [
+        "Nika",
+        "Hito Hito",
+        "Sun God",
+        "toon force",
+        "awakening"
+      ],
+      "revealLevel": "major_spoiler"
+    }
+  },
+  "4": {
+    "tags": [
+      "body_based"
+    ],
+    "abilityClasses": [
+      "animal_transformation",
+      "body_modification"
+    ],
+    "combatRoles": [
+      "offense",
+      "mobility"
+    ],
+    "weaknesses": [
+      "Mostly close-range",
+      "Standard sea weakness"
+    ],
+    "strengths": [
+      "Hybrid physical boost",
+      "Durable guardian combat style"
+    ],
+    "awakeningStatus": "unknown",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 3,
+      "defense": 3,
+      "mobility": 4,
+      "utility": 2,
+      "range": 2,
+      "battlefieldControl": 2,
+      "complexity": 2,
+      "narrativeImpact": 2
+    },
+    "spoiler": {
+      "firstKnownArc": "Alabasta",
+      "firstKnownChapter": 196,
+      "firstKnownEpisode": 120,
+      "revealLevel": "safe"
+    }
+  },
+  "5": {
+    "tags": [
+      "rare",
+      "high_utility"
+    ],
+    "abilityClasses": [
+      "time_or_age_manipulation",
+      "utility"
+    ],
+    "combatRoles": [
+      "support",
+      "utility"
+    ],
+    "weaknesses": [
+      "Cannot travel into the past",
+      "Standard sea weakness"
+    ],
+    "strengths": [
+      "Long-range temporal escape",
+      "Unique timeline utility"
+    ],
+    "awakeningStatus": "unknown",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 1,
+      "defense": 2,
+      "mobility": 5,
+      "utility": 5,
+      "range": 5,
+      "battlefieldControl": 3,
+      "complexity": 4,
+      "narrativeImpact": 4
+    },
+    "spoiler": {
+      "firstKnownArc": "Wano Country",
+      "firstKnownChapter": 920,
+      "firstKnownEpisode": 910,
+      "safeName": "Later-arc time fruit",
+      "safeRomanName": "Name hidden until Wano Country",
+      "safeDescription": "A later-arc time-related fruit is documented in reveal metadata.",
+      "sensitiveTerms": [
+        "Toki",
+        "time travel",
+        "Wano"
+      ],
+      "revealLevel": "moderate_spoiler"
+    }
+  },
+  "op-op-fruit": {
+    "tags": [
+      "spatial",
+      "medical",
+      "high_utility",
+      "rare"
+    ],
+    "abilityClasses": [
+      "spatial_manipulation",
+      "healing",
+      "control"
+    ],
+    "combatRoles": [
+      "support",
+      "battlefield_control",
+      "utility"
+    ],
+    "weaknesses": [
+      "Room techniques can be stamina intensive",
+      "Standard sea weakness"
+    ],
+    "strengths": [
+      "Extreme surgical precision",
+      "Battlefield repositioning",
+      "Medical utility"
+    ],
+    "awakeningStatus": "confirmed",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 4,
+      "defense": 3,
+      "mobility": 5,
+      "utility": 5,
+      "range": 5,
+      "battlefieldControl": 5,
+      "complexity": 5,
+      "narrativeImpact": 4
+    },
+    "spoiler": {
+      "firstKnownArc": "Punk Hazard",
+      "firstKnownChapter": 661,
+      "firstKnownEpisode": 586,
+      "safeName": "Later-arc surgical fruit",
+      "safeRomanName": "Name hidden until Punk Hazard",
+      "safeDescription": "A later-arc Paramecia reveal is documented in reveal metadata.",
+      "sensitiveTerms": [
+        "Law",
+        "Room",
+        "Ope Ope",
+        "surgeon"
+      ],
+      "revealLevel": "moderate_spoiler"
+    }
+  },
+  "moku-moku-no-mi": {
+    "tags": [
+      "elemental"
+    ],
+    "abilityClasses": [
+      "elemental_transformation",
+      "substance_generation"
+    ],
+    "combatRoles": [
+      "mobility",
+      "crowd_control",
+      "recon"
+    ],
+    "weaknesses": [
+      "Standard sea weakness",
+      "Can be countered by Haki"
+    ],
+    "strengths": [
+      "Logia intangibility",
+      "Area coverage",
+      "Restraint utility"
+    ],
+    "awakeningStatus": "unknown",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 3,
+      "defense": 4,
+      "mobility": 4,
+      "utility": 3,
+      "range": 4,
+      "battlefieldControl": 4,
+      "complexity": 2,
+      "narrativeImpact": 3
+    },
+    "spoiler": {
+      "firstKnownArc": "Loguetown",
+      "firstKnownChapter": 100,
+      "firstKnownEpisode": 48,
+      "revealLevel": "safe"
+    }
+  },
+  "hito-hito-no-mi-model-nika": {
+    "tags": [
+      "mythical",
+      "body_based",
+      "toon_force",
+      "awakening_confirmed"
+    ],
+    "abilityClasses": [
+      "body_modification",
+      "mythical_transformation",
+      "conceptual_hax"
+    ],
+    "combatRoles": [
+      "offense",
+      "defense",
+      "mobility"
+    ],
+    "weaknesses": [
+      "Major stamina drain after peak output",
+      "Standard sea weakness"
+    ],
+    "strengths": [
+      "Extreme physical freedom",
+      "Creative combat scaling",
+      "Confirmed awakening"
+    ],
+    "awakeningStatus": "confirmed",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 5,
+      "defense": 5,
+      "mobility": 5,
+      "utility": 5,
+      "range": 4,
+      "battlefieldControl": 5,
+      "complexity": 5,
+      "narrativeImpact": 5
+    },
+    "spoiler": {
+      "firstKnownArc": "Wano Country",
+      "firstKnownChapter": 1044,
+      "firstKnownEpisode": 1071,
+      "safeName": "Gomu Gomu no Mi",
+      "safeRomanName": "Gomu Gomu no Mi",
+      "safeDescription": "The publicly known rubber-body fruit is shown while its true nature, tags, awakening, and later reveal details are hidden.",
+      "sensitiveTerms": [
+        "Nika",
+        "Hito Hito",
+        "Sun God",
+        "toon force",
+        "awakening"
+      ],
+      "revealLevel": "major_spoiler"
+    }
+  },
+  "inu-inu-no-mi-model-jackal": {
+    "tags": [
+      "body_based"
+    ],
+    "abilityClasses": [
+      "animal_transformation",
+      "body_modification"
+    ],
+    "combatRoles": [
+      "offense",
+      "mobility"
+    ],
+    "weaknesses": [
+      "Mostly close-range",
+      "Standard sea weakness"
+    ],
+    "strengths": [
+      "Hybrid physical boost",
+      "Durable guardian combat style"
+    ],
+    "awakeningStatus": "unknown",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 3,
+      "defense": 3,
+      "mobility": 4,
+      "utility": 2,
+      "range": 2,
+      "battlefieldControl": 2,
+      "complexity": 2,
+      "narrativeImpact": 2
+    },
+    "spoiler": {
+      "firstKnownArc": "Alabasta",
+      "firstKnownChapter": 196,
+      "firstKnownEpisode": 120,
+      "revealLevel": "safe"
+    }
+  },
+  "time-time-fruit": {
+    "tags": [
+      "rare",
+      "high_utility"
+    ],
+    "abilityClasses": [
+      "time_or_age_manipulation",
+      "utility"
+    ],
+    "combatRoles": [
+      "support",
+      "utility"
+    ],
+    "weaknesses": [
+      "Cannot travel into the past",
+      "Standard sea weakness"
+    ],
+    "strengths": [
+      "Long-range temporal escape",
+      "Unique timeline utility"
+    ],
+    "awakeningStatus": "unknown",
+    "canonStatus": "canon",
+    "subjectiveScores": {
+      "offense": 1,
+      "defense": 2,
+      "mobility": 5,
+      "utility": 5,
+      "range": 5,
+      "battlefieldControl": 3,
+      "complexity": 4,
+      "narrativeImpact": 4
+    },
+    "spoiler": {
+      "firstKnownArc": "Wano Country",
+      "firstKnownChapter": 920,
+      "firstKnownEpisode": 910,
+      "safeName": "Later-arc time fruit",
+      "safeRomanName": "Name hidden until Wano Country",
+      "safeDescription": "A later-arc time-related fruit is documented in reveal metadata.",
+      "sensitiveTerms": [
+        "Toki",
+        "time travel",
+        "Wano"
+      ],
+      "revealLevel": "moderate_spoiler"
+    }
+  }
+}

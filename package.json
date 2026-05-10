@@ -1,0 +1,39 @@
+{
+  "name": "devil-fruit",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "eslint . --max-warnings=0",
+    "test": "vitest run",
+    "test:e2e": "node scripts/smoke-e2e.mjs",
+    "test:a11y": "node scripts/smoke-a11y.mjs",
+    "data:fetch": "tsc -p tsconfig.scripts.json && node .tmp-data-fetch/scripts/fetch-data.js",
+    "data:validate": "tsc -p tsconfig.scripts.json && node .tmp-data-fetch/scripts/validate-enrichment.js"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.10.2",
+    "next": "15.5.18",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@testing-library/jest-dom": "6.6.3",
+    "@testing-library/react": "16.3.0",
+    "@types/node": "22.15.3",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "@vitejs/plugin-react": "4.4.1",
+    "autoprefixer": "10.4.21",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "15.5.18",
+    "jsdom": "26.1.0",
+    "postcss": "^8.5.10",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.31.0",
+    "vitest": "3.1.2"
+  }
+}

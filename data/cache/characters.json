@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "slug": "monkey-d-luffy",
+    "name": "Monkey D. Luffy",
+    "job": "Captain",
+    "bounty": "3,000,000,000",
+    "bountyNumber": 3000000000,
+    "status": "alive",
+    "fruitId": 138,
+    "crew": {
+      "id": 1,
+      "slug": "mugiwara-no-ichimi",
+      "name": "Straw Hat Pirates",
+      "romanName": "Mugiwara no Ichimi",
+      "status": "active",
+      "isYonko": true
+    }
+  },
+  {
+    "id": 2,
+    "slug": "trafalgar-d-water-law",
+    "name": "Trafalgar D. Water Law",
+    "job": "Captain / Doctor",
+    "bounty": "3,000,000,000",
+    "bountyNumber": 3000000000,
+    "status": "alive",
+    "fruitId": 81,
+    "crew": {
+      "id": 2,
+      "slug": "hato-no-kaizokudan",
+      "name": "Heart Pirates",
+      "romanName": "Hato no Kaizokudan",
+      "status": "active",
+      "isYonko": false
+    }
+  },
+  {
+    "id": 3,
+    "slug": "smoker",
+    "name": "Smoker",
+    "job": "Vice Admiral",
+    "bounty": "unknown",
+    "bountyNumber": null,
+    "status": "alive",
+    "fruitId": 86,
+    "crew": {
+      "id": 3,
+      "slug": "kaigun",
+      "name": "Navy",
+      "romanName": "Kaigun",
+      "status": "active",
+      "isYonko": false
+    }
+  },
+  {
+    "id": 4,
+    "slug": "chaka",
+    "name": "Chaka",
+    "job": "Royal Guard",
+    "bounty": "none",
+    "bountyNumber": null,
+    "status": "alive",
+    "fruitId": 30
+  }
+]

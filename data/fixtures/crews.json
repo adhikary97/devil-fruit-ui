@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "slug": "straw-hat-pirates",
+    "name": "Straw Hat Pirates",
+    "romanName": "Mugiwara no Ichimi",
+    "description": "A small, high-impact pirate crew led by Monkey D. Luffy.",
+    "status": "active",
+    "number": "10",
+    "totalPrime": "8,816,001,000",
+    "isYonko": true
+  },
+  {
+    "id": 2,
+    "slug": "heart-pirates",
+    "name": "Heart Pirates",
+    "romanName": "Hato no Kaizokudan",
+    "description": "A submarine-based crew led by Trafalgar D. Water Law.",
+    "status": "active",
+    "number": "21",
+    "totalPrime": "3,000,000,000",
+    "isYonko": false
+  },
+  {
+    "id": 3,
+    "slug": "navy",
+    "name": "Navy",
+    "romanName": "Kaigun",
+    "description": "The World Government's military sea force.",
+    "status": "active",
+    "number": "unknown",
+    "totalPrime": "unknown",
+    "isYonko": false
+  }
+]

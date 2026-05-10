@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "slug": "mugiwara-no-ichimi",
+    "name": "Straw Hat Pirates",
+    "romanName": "Mugiwara no Ichimi",
+    "status": "active",
+    "isYonko": true
+  },
+  {
+    "id": 2,
+    "slug": "hato-no-kaizokudan",
+    "name": "Heart Pirates",
+    "romanName": "Hato no Kaizokudan",
+    "status": "active",
+    "isYonko": false
+  },
+  {
+    "id": 3,
+    "slug": "kaigun",
+    "name": "Navy",
+    "romanName": "Kaigun",
+    "status": "active",
+    "isYonko": false
+  }
+]

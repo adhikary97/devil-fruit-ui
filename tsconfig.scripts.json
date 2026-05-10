@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "isolatedModules": false,
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "noEmit": false,
+    "outDir": ".tmp-data-fetch",
+    "target": "ES2022"
+  },
+  "include": [
+    "scripts/**/*.ts",
+    "src/lib/data/pipeline.ts",
+    "src/lib/enrichment-validation.ts",
+    "src/lib/types.ts"
+  ]
+}
